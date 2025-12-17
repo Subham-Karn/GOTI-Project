@@ -136,6 +136,6 @@ All images and brand names are used for demonstration only.
 ````
 ---
 #Live Demo
-**Click Here**(https://github.com/Subham-Karn/GOTI-Project/new/main?filename=README.md)[https://github.com/Subham-Karn/GOTI-Project/new/main?filename=README.md]
+**Click Here**:[[https://github.com/Subham-Karn/GOTI-Project/new/main?filename=README.md](https://goti-project.netlify.app/)]
 ---
 
